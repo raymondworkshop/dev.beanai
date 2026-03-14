@@ -1,3 +1,3 @@
 ### dev.beanai
 
-personal assistant with AI
+Your personal assistant with AI
